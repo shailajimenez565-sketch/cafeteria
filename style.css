@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #a9926e;
+  }
+  
+  h1 {
+    font-size: 2em;
+    margin-bottom: 20px;
+  }
+  
+.productos {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* 5 columnas exactas */
+  gap: 20px; /* espacio entre productos */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.producto {
+  text-align: center;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.producto img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+  
+  .producto h3 {
+    margin: 10px 0 5px;
+  }
+  
+  .producto p {
+    margin: 5px 0;
+    font-weight: bold;
+  }
+  
+  .producto button {
+    padding: 5px 10px;
+    background-color: #9f9676;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .producto button:hover {
+    background-color: #cebe96;
+  }
+  
+  .carrito h2 {
+    margin-bottom: 10px;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgb(192, 174, 139);
+  }
+  
+  th, td {
+    border: 1px solid #000000;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  thead {
+    background-color: #8e7554;
+  }
+  
+  tbody td[colspan="5"] {
+    text-align: left;
+    color: #8e7554;
+    font-style: italic;
+  }
